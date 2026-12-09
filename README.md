@@ -9,10 +9,10 @@ Tap a city for details; tap one of your armies to issue a march order. Tax, dipl
 도시를 눌러 상세를 확인하고 우리 군대를 눌러 행군 명령을 내리세요. 세율, 외교 지원, 경제 파괴가 천하의 형세를 좌우합니다.
 
 
-![输入图片说明](pic/ic_launcher.png)
-![输入图片说明](pic/all1.webp)
-![输入图片说明](pic/all2.webp)
-![输入图片说明](pic/all3.webp)
-![输入图片说明](pic/cn1.webp)
-![输入图片说明](pic/en1.webp)
-![输入图片说明](pic/jp1.webp)
+![输入图片说明](/pic/ic_launcher.png)
+![输入图片说明](/pic/all1.webp)
+![输入图片说明](/pic/all2.webp)
+![输入图片说明](/pic/all3.webp)
+![输入图片说明](/pic/cn1.webp)
+![输入图片说明](/pic/en1.webp)
+![输入图片说明](/pic/jp1.webp)
