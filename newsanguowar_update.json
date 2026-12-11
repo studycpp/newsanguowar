@@ -1,13 +1,13 @@
 {
-  "version_code": 100,
-  "version_filename": "newsanguowar_v1.00.apk",
-  "version_info": "asasa",
-  "download_url": "https://gitee.com/studycpp/newsanguowar/releases/download/v1.00/newsanguowar_v1.00.apk",
-  "version_info2": "1.02",
-  "download_url2": "https://github.com/studycpp/newsanguowar/releases/download/v1.00/newsanguowar_v1.00.apk",
-  "data_code":100,
-  "data_download_url": "https://gitee.com/studycpp/newsanguowar/releases/download/v1.00/data.zip",
-  "data_download_url2": "https://github.com/studycpp/newsanguowar/releases/download/v1.00/data.zip"
+  "version_code": 210,
+  "version_filename": "newsanguowar_v2.10.apk",
+  "version_info": "修正财政数据错误.大幅调高AI势力水平,地图和道路数据优化,软件和界面若干调整",
+  "download_url": "https://gitee.com/studycpp/newsanguowar/releases/download/v2.10/newsanguowar_v2.10.apk",
+  "version_info2": "Corrected financial data errors. Significantly increased the level of AI influence, optimized map and road data, and made several adjustments to software and interface",
+  "download_url2": "https://github.com/studycpp/newsanguowar/releases/download/v2.10/newsanguowar_v2.10.apk",
+  "data_code":200,
+  "data_download_url": "https://gitee.com/studycpp/newsanguowar/releases/download/v2.10/data.zip",
+  "data_download_url2": "https://github.com/studycpp/newsanguowar/releases/download/v2.10/data.zip"
 
 }
 
