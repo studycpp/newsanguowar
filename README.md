@@ -23,3 +23,16 @@ Tap a city for details; tap one of your armies to issue a march order. Tax, dipl
 ![输入图片说明](/pic/jp3.webp)
 ![输入图片说明](/pic/jp4.webp)
 ![输入图片说明](/pic/jp5.webp)
+
+
+[夸克网盘]
+链接：https://pan.quark.cn/s/317a305c9afc
+
+
+[百度网盘]
+链接：https://pan.baidu.com/s/17Vsgv7a39rp3KFyRAbDUDw?pwd=1111
+提取码：1111
+
+[直接连接]
+https://gittee.com/studycpp/newsanguowar/releases/download/v2.25/newsanguowar_v2.25.apk
+https://github.com/studycpp/newsanguowar/releases/download/v2.25/newsanguowar_v2.25.apk
