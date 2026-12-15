@@ -35,4 +35,5 @@ Tap a city for details; tap one of your armies to issue a march order. Tax, dipl
 
 [直接连接]
 https://gittee.com/studycpp/newsanguowar/releases/download/v2.30/newsanguowar_v2.30.apk
+
 https://github.com/studycpp/newsanguowar/releases/download/v2.30/newsanguowar_v2.30.apk
