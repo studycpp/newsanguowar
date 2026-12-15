@@ -1,13 +1,13 @@
 {
-  "version_code": 225,
-  "version_filename": "newsanguowar_v2.25.apk",
-  "version_info": "大幅调高AI控制的势力水平,完善游戏各个方面",
-  "download_url": "https://gitee.com/studycpp/newsanguowar/releases/download/v2.25/newsanguowar_v2.25.apk",
-  "version_info2": "Significantly increase the level of AI-controlled factions and improve all aspects of the game",
-  "download_url2": "https://github.com/studycpp/newsanguowar/releases/download/v2.25/newsanguowar_v2.25.apk",
+  "version_code": 230,
+  "version_filename": "newsanguowar_v2.30.apk",
+  "version_info": "优化逻辑和行军线路,节省运行资源.修改税率等问题;同时改善面板使命令操作更方便",
+  "download_url": "https://gitee.com/studycpp/newsanguowar/releases/download/v2.30/newsanguowar_v2.30.apk",
+  "version_info2": "Optimize logic and marching routes to save operational resources. Modify tax rates and other issues; meanwhile, improve the panel to make command operations more convenient",
+  "download_url2": "https://github.com/studycpp/newsanguowar/releases/download/v2.30/newsanguowar_v2.30.apk",
   "data_code":225,
-  "data_download_url": "https://gitee.com/studycpp/newsanguowar/releases/download/v2.25/data.zip",
-  "data_download_url2": "https://github.com/studycpp/newsanguowar/releases/download/v2.25/data.zip"
+  "data_download_url": "https://gitee.com/studycpp/newsanguowar/releases/download/v2.30/data.zip",
+  "data_download_url2": "https://github.com/studycpp/newsanguowar/releases/download/v2.30/data.zip"
 
 }
 
